@@ -308,3 +308,21 @@ h3 sup {
     display: flex;
     gap: 22px;
 }
+.nav_3 img{
+    padding-left: 54px;
+    position: relative;
+}
+.nav_3 h2{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 125px;
+    left: 420px;
+    font-size: 43px;
+}
+.saaa{
+    padding-top: 110px;
+    padding-left: 50px;
+}
